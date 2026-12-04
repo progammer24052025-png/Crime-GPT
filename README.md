@@ -6,6 +6,13 @@
 **Problem Statement ID:** KANADSHIELD26_P2_06
 **Domain:** Legal Intelligence & Automation
 
+**[Live demo →](https://crime-gpt-gamma.vercel.app)**
+
+<p>
+  <img src="docs/screenshot-desktop.jpg" alt="CrimeGPT sign-in screen on desktop" width="72%">
+  <img src="docs/screenshot-mobile.jpg" alt="CrimeGPT sign-in screen on mobile" width="22%">
+</p>
+
 ---
 
 CrimeGPT 2.0 is an AI-powered investigation, documentation, and legal intelligence platform built for Indian law enforcement. It eliminates redundant data entry across legal documents, auto-generates court-ready documents from a unified case data pool, and provides real-time legal section mapping using the **Bharatiya Nyaya Sanhita (BNS) 2023**, **Bharatiya Nagarik Suraksha Sanhita (BNSS) 2023**, and **Bharatiya Sakshya Adhiniyam (BSA) 2023** — with **IPC, CrPC, and Indian Evidence Act legacy cross-references** on every applicable section.
